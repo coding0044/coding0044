@@ -1,110 +1,173 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=8&section=header" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:071a12,45:0d4429,100:39d353&text=FARAZ%20AHMED&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20CS%20STUDENT&descAlignY=60&descSize=16" width="100%" alt="Faraz Ahmed — Full Stack Developer">
 
-# 🟩 F A R A Z   A H M E D
+<a href="https://github.com/coding0044">
+  <img src="https://github.com/coding0044.png" width="135" height="135" style="border-radius:50%;" alt="Faraz Ahmed GitHub avatar">
+</a>
 
-### FULL STACK DEVELOPER  ·  REACT & NEXT.JS  ·  CS STUDENT
+### Building ideas into useful digital experiences.
 
-[![GitHub](https://img.shields.io/badge/GITHUB-coding0044-39d353?style=for-the-badge&logo=github&logoColor=white)](https://github.com/coding0044)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-39d353?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/faraz-ahmed-612000307/)
-[![Email](https://img.shields.io/badge/EMAIL-CONTACT-39d353?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faraz.maju@gmail.com)
+<p>
+  <a href="https://github.com/coding0044"><img src="https://img.shields.io/badge/GitHub-coding0044-0d1117?style=for-the-badge&logo=github&logoColor=39d353" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/faraz-ahmed-612000307/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=39d353" alt="LinkedIn"></a>
+  <a href="mailto:faraz.maju@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-0d1117?style=for-the-badge&logo=gmail&logoColor=39d353" alt="Email"></a>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2800&pause=900&color=39D353&center=true&vCenter=true&width=650&lines=I+BUILD+FOR+THE+WEB;REACT+%2F+NEXT.JS+%2F+NODE.JS;ONE+COMMIT+AT+A+TIME" alt="Animated tagline">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1100&color=39D353&center=true&vCenter=true&width=720&lines=React.js+%7C+Next.js+%7C+Node.js;Turning+ideas+into+web+applications;Learning.+Building.+Improving.+Repeating." alt="Animated developer tagline">
 
 </div>
 
 ---
 
-## `01 / ABOUT`
+## `01` — THE DEVELOPER BEHIND THE COMMITS
 
-```text
-🟩  FARAZ AHMED
-🟩  ├── Computer Science Student — MAJU
-🟩  ├── Full Stack Developer
-🟩  ├── Frontend: React.js · Next.js · JavaScript
-🟩  ├── Backend: Node.js · Express.js · REST APIs
-🟩  └── Databases: MongoDB · MySQL
-```
+Hey! I'm **Faraz Ahmed**, a Computer Science student at **Mohammad Ali Jinnah University (MAJU)** and a Full Stack Developer from **Karachi, Pakistan**.
 
-I am a Computer Science student at **Mohammad Ali Jinnah University (MAJU)** and a Full Stack Developer based in Karachi, Pakistan. I enjoy building modern web applications, creating useful user experiences, and learning technologies that help turn ideas into working products.
+I enjoy building modern web applications that bring together thoughtful user experiences, reliable backend systems, and practical problem-solving. I like understanding how the complete product works — from the first interface users see to the APIs and data behind it.
 
-- 🧩 Interested in full-stack development and AI-powered applications.
-- 🌱 Always learning and improving my engineering skills.
-- 🤝 Open to collaboration and interesting software projects.
+- 🎓 **Currently:** BS Computer Science student at MAJU.
+- 💻 **Building with:** React.js, Next.js, JavaScript, Node.js and Express.js.
+- 🧠 **Exploring:** AI-powered applications, backend architecture and better software practices.
+- 🎯 **Focused on:** Writing maintainable code and building useful products.
+- 🤝 **Open to:** Collaboration, learning opportunities and interesting software projects.
+- 📍 **Based in:** Karachi, Pakistan.
 
-## `02 / STACK`
+> My goal is simple: keep learning, keep shipping, and make every project better than the last.
+
+## `02` — MY DEVELOPMENT TOOLKIT
 
 <div align="center">
 
-| FRONTEND | BACKEND | DATABASES | LANGUAGES |
-|:---:|:---:|:---:|:---:|
-| ![React](https://img.shields.io/badge/React-39d353?style=flat-square&logo=react&logoColor=111) | ![Node](https://img.shields.io/badge/Node.js-39d353?style=flat-square&logo=nodedotjs&logoColor=111) | ![MongoDB](https://img.shields.io/badge/MongoDB-39d353?style=flat-square&logo=mongodb&logoColor=111) | ![JavaScript](https://img.shields.io/badge/JavaScript-39d353?style=flat-square&logo=javascript&logoColor=111) |
-| ![Next](https://img.shields.io/badge/Next.js-39d353?style=flat-square&logo=nextdotjs&logoColor=111) | ![Express](https://img.shields.io/badge/Express-39d353?style=flat-square&logo=express&logoColor=111) | ![MySQL](https://img.shields.io/badge/MySQL-39d353?style=flat-square&logo=mysql&logoColor=111) | ![Python](https://img.shields.io/badge/Python-39d353?style=flat-square&logo=python&logoColor=111) |
-| ![HTML5](https://img.shields.io/badge/HTML5-39d353?style=flat-square&logo=html5&logoColor=111) | ![REST](https://img.shields.io/badge/REST_APIs-39d353?style=flat-square) | | ![C++](https://img.shields.io/badge/C++-39d353?style=flat-square&logo=cplusplus&logoColor=111) |
-| ![CSS3](https://img.shields.io/badge/CSS3-39d353?style=flat-square&logo=css3&logoColor=111) | | | |
+### FRONTEND — Interfaces people enjoy using
 
-**TOOLS**
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind&theme=dark" alt="HTML, CSS, JavaScript, React, Next.js and Tailwind CSS">
 
-![Git](https://img.shields.io/badge/Git-39d353?style=flat-square&logo=git&logoColor=111)
-![GitHub](https://img.shields.io/badge/GitHub-39d353?style=flat-square&logo=github&logoColor=111)
-![VS Code](https://img.shields.io/badge/VS_Code-39d353?style=flat-square&logo=visualstudiocode&logoColor=111)
-![Figma](https://img.shields.io/badge/Figma-39d353?style=flat-square&logo=figma&logoColor=111)
-![Vercel](https://img.shields.io/badge/Vercel-39d353?style=flat-square&logo=vercel&logoColor=111)
+### BACKEND — Logic behind the experience
+
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" alt="Node.js and Express.js">
+
+### DATABASES — Working with application data
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" alt="MongoDB and MySQL">
+
+### PROGRAMMING & TOOLS
+
+<img src="https://skillicons.dev/icons?i=python,cpp,git,github,vscode,figma,vercel&theme=dark" alt="Python, C++, Git, GitHub, VS Code, Figma and Vercel">
 
 </div>
 
-## `03 / GITHUB ACTIVITY`
+## `03` — WHAT I LIKE TO BUILD
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 Full Stack Web Apps
+
+Responsive interfaces, reusable components, authentication flows, APIs and database-backed features.
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 AI-Powered Applications
+
+Practical applications that use data and intelligent features to solve real problems.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### ⚙️ Backend & APIs
+
+Clean server-side logic, REST APIs, database integration and reliable application workflows.
+
+</td>
+<td width="50%" valign="top">
+
+### 🎨 Product UI & UX
+
+Simple, consistent interfaces with attention to usability, accessibility and detail.
+
+</td>
+</tr>
+</table>
+
+## `04` — GITHUB IN NUMBERS
 
 <div align="center">
 
 <a href="https://github.com/coding0044">
-  <img src="https://github-readme-stats.vercel.app/api?username=coding0044&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9&include_all_commits=true" height="165" alt="GitHub stats">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=coding0044&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9&rank_icon=github" alt="Faraz's GitHub statistics">
 </a>
 <a href="https://github.com/coding0044">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=coding0044&layout=compact&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9" height="165" alt="Top languages">
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=coding0044&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9" alt="Most used programming languages">
 </a>
 
-<img src="https://streak-stats.demolab.com?user=coding0044&hide_border=true&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" width="80%" alt="Contribution streak">
+<br>
+
+<img src="https://streak-stats.demolab.com?user=coding0044&hide_border=true&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" width="82%" alt="GitHub contribution streak">
 
 </div>
 
-## `04 / CONTRIBUTION GRID`
+## `05` — EVERY SQUARE TELLS A STORY
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/39d353/coding0044" width="100%" alt="GitHub contribution calendar">
+<img src="https://ghchart.rshah.org/39d353/coding0044" width="100%" alt="Faraz's GitHub contribution calendar">
 
-<sub>Each square represents a day of GitHub activity. The graph is supplied by an external contribution-chart service.</sub>
+<sub>One square at a time. Keep showing up, keep learning, keep building.</sub>
+
+<br><br>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=coding0044&bg_color=0d1117&color=c9d1d9&line=39d353&point=ffffff&area=true&area_color=0d4429&hide_border=true" width="100%" alt="GitHub activity graph">
 
 </div>
 
-## `05 / SELECTED PROJECTS`
+## `06` — PROJECTS I'VE BEEN WORKING ON
+
+A few repositories and products from my development journey. Explore the code and follow the progress.
 
 <div align="center">
 
 <a href="https://github.com/coding0044/SmartAttendAI">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=coding0044&repo=SmartAttendAI&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353" width="48%" alt="SmartAttendAI">
-</a>
-<a href="https://github.com/coding0044/mindoverstress_project">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=coding0044&repo=mindoverstress_project&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353" width="48%" alt="Mind Over Stress">
-</a>
-<a href="https://github.com/coding0044/BookWords">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=coding0044&repo=BookWords&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353" width="48%" alt="BookWords">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=coding0044&repo=SmartAttendAI&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353" width="48%" alt="SmartAttendAI repository card">
 </a>
 <a href="https://github.com/words-to-wellness/webapp">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=words-to-wellness&repo=webapp&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353" width="48%" alt="Words to Wellness">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=words-to-wellness&repo=webapp&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353" width="48%" alt="Words to Wellness repository card">
+</a>
+<a href="https://github.com/coding0044/mindoverstress_project">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=coding0044&repo=mindoverstress_project&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353" width="48%" alt="Mind Over Stress repository card">
+</a>
+<a href="https://github.com/coding0044/BookWords">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=coding0044&repo=BookWords&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&icon_color=39d353" width="48%" alt="BookWords repository card">
 </a>
 
 </div>
 
-## `06 / FIND ME`
+## `07` — HOW I APPROACH DEVELOPMENT
+
+| Principle | What it means to me |
+|:--|:--|
+| **Keep it clear** | Prefer readable, maintainable code over unnecessary complexity. |
+| **Build for people** | Start with the problem and make the experience useful. |
+| **Learn continuously** | Improve through documentation, experimentation and feedback. |
+| **Finish the details** | Test, refine and polish instead of stopping at “it works”. |
+
+## `08` — LET'S CONNECT
+
+Have an idea, opportunity, or project to discuss? I'd be happy to connect.
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-coding0044-161b22?style=for-the-badge&logo=github)](https://github.com/coding0044)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Faraz_Ahmed-161b22?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/faraz-ahmed-612000307/)
-[![Email](https://img.shields.io/badge/Email-faraz.maju%40gmail.com-161b22?style=for-the-badge&logo=gmail)](mailto:faraz.maju@gmail.com)
+<a href="https://github.com/coding0044"><img src="https://img.shields.io/badge/GitHub-Explore%20my%20code-161b22?style=for-the-badge&logo=github&logoColor=39d353" alt="GitHub"></a>
+<a href="https://www.linkedin.com/in/faraz-ahmed-612000307/"><img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-161b22?style=for-the-badge&logo=linkedin&logoColor=39d353" alt="LinkedIn"></a>
+<a href="mailto:faraz.maju@gmail.com"><img src="https://img.shields.io/badge/Email-Start%20a%20conversation-161b22?style=for-the-badge&logo=gmail&logoColor=39d353" alt="Email"></a>
+
+<br>
+
+**📧 faraz.maju@gmail.com** · **📍 Karachi, Pakistan**
 
 </div>
 
@@ -112,14 +175,14 @@ I am a Computer Science student at **Mohammad Ali Jinnah University (MAJU)** and
 
 <div align="center">
 
-### `07 / STATUS`
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:39d353,100:0d4429&height=3&section=footer" width="100%" alt="">
 
-```text
-[■■■■■■■■■■■■■■■■■■■■]  EVERYTHING UP-TO-DATE
-```
+### `STATUS: ALWAYS BUILDING`
 
-**Built with curiosity, consistency, and a commit at a time.**
+**Thanks for stopping by. See you in the next commit!** 🟩
 
-<sub>Faraz Ahmed · Karachi, Pakistan</sub>
+<img src="https://komarev.com/ghpvc/?username=coding0044&style=for-the-badge&color=0d4429&label=PROFILE+VIEWS" alt="Profile views">
+
+<sub>Designed with 💚 by Faraz Ahmed</sub>
 
 </div>
