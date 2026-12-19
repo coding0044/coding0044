@@ -3,14 +3,14 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-  <img src="./dark.svg" alt="Faraz Ahmed — Full Stack Developer, React and Next.js Specialist, and Computer Science student." width="100%">
+  <img src="./dark.svg" alt="Faraz Ahmed — AI Engineer and Full Stack Developer" width="100%">
 </picture>
 
-# Hey, I'm Faraz Ahmed 👋
+# Hi, I'm Faraz Ahmed 👋
 
-### Full Stack Developer · React & Next.js Specialist · CS Student
+### AI Engineer · Full Stack Developer · React & Next.js Specialist
 
-Building clean, responsive web experiences and practical full-stack applications.
+I build modern web applications and explore AI-powered solutions that solve practical problems.
 
 [![GitHub](https://img.shields.io/badge/GitHub-coding0044-181717?style=for-the-badge&logo=github)](https://github.com/coding0044)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-0A66C2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faraz.maju@gmail.com)
@@ -21,61 +21,74 @@ Building clean, responsive web experiences and practical full-stack applications
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science student at **Mohammad Ali Jinnah University (MAJU)** and a Full Stack Developer interested in creating useful, user-friendly web applications.
+I'm a Computer Science student at **Mohammad Ali Jinnah University (MAJU)** with **1 year of professional development experience**. My interests span AI engineering and full-stack development, from building interactive interfaces to developing backend services and intelligent application concepts.
 
-- 💻 Focused on **React.js, Next.js, JavaScript, and Node.js**.
-- 🔧 Work across frontend interfaces and backend application development.
-- 🧩 Interested in building practical products, learning modern tools, and improving code quality.
-- 🤝 Open to connecting about junior frontend and full-stack development opportunities.
+- 🤖 Interested in AI engineering and practical AI-powered applications.
+- ⚛️ Build web experiences with React.js and Next.js.
+- 🐍 Work with Python and explore AI/ML development.
+- 🔧 Develop backend functionality with Node.js, Express.js and APIs.
+- 🌱 Continuously learning, experimenting and improving as an engineer.
+
+## 🧠 AI & Engineering Focus
+
+- AI-powered application development
+- Python development and AI/ML concepts
+- Intelligent web application workflows
+- Full-stack application architecture
+- Frontend engineering and backend APIs
 
 ## 🧰 Tech Stack
+
+**AI / Programming**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 **Frontend**
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=fff)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3)
 
 **Backend & Databases**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=fff)
-![Express.js](https://img.shields.io/badge/Express.js-111827?style=for-the-badge&logo=express)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=fff)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=fff)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-111827?style=for-the-badge&logo=express)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-**Tools & Other Technologies**
+**Tools**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=fff)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=fff)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=fff)
 
 ## 🚀 Featured Projects
 
-| Project | Overview |
+| Project | Description |
 |---|---|
-| **University Portal** | A university-focused web application project. |
-| **MSN-Academy** | An education-focused web application project. |
-| **Personal Portfolio** | A portfolio website presenting development work and skills. |
-| **Words to Wellness** | A web application focused on therapeutic writing and wellness. |
-| **SmartAttendAI** | An AI-based smart attendance project with face-recognition functionality. |
+| **SmartAttendAI** | AI-based smart attendance management with face-recognition functionality. |
+| **HireSense AI** | AI-focused project concept for hiring and recruitment workflows. |
+| **Words to Wellness** | A therapeutic writing and wellness web application. |
+| **University Portal** | A university-focused web application. |
+| **MSN-Academy** | An education-focused web application. |
+| **Personal Portfolio** | A portfolio website showcasing development work. |
 
-## 💼 Experience
+## 💼 Professional Experience
 
 **Trovant Solution**  
 *Web Development Intern → Full Stack Developer*
 
-Hands-on experience working on web development and full-stack application tasks.  
-**Experience stated:** 5–6 months.
+**1 year of professional development experience**, including web development and full-stack application work.
 
 ## 🎓 Education
 
 **BS Computer Science**  
 Mohammad Ali Jinnah University (MAJU)
 
-## 📊 GitHub
+## 📊 GitHub Activity
 
 <div align="center">
 
@@ -84,7 +97,7 @@ Mohammad Ali Jinnah University (MAJU)
 
 </div>
 
-## 🤝 Let's Connect
+## 🤝 Connect With Me
 
 - **GitHub:** [@coding0044](https://github.com/coding0044)
 - **Email:** [faraz.maju@gmail.com](mailto:faraz.maju@gmail.com)
@@ -92,5 +105,5 @@ Mohammad Ali Jinnah University (MAJU)
 ---
 
 <div align="center">
-  <sub>Thanks for visiting my profile. Let's build something meaningful. ✨</sub>
+  <sub>Build with curiosity. Engineer with purpose. Keep learning. ✨</sub>
 </div>
